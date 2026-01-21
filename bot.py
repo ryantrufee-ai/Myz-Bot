@@ -38,6 +38,7 @@ MYZ_ROASTS = [
     "Server abuser spotted",
     "Free nitro collector",
     "Boost allergy confirmed",
+    "You guys traded BK for this?",
     "Message sent, wallet closed",
     "Another freeloader moment",
     "Boost when?",
